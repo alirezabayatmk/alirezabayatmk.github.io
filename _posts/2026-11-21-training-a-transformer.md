@@ -1,13 +1,13 @@
 ---
-title: "Training a Transformer, one number at a time"
+title: "Training a Transformer, step by step"
 date: 2026-11-21
 tags: [transformers, interactive]
-description: "A step-by-step simulation of one complete training run of a GPT, end to end, with every number computed by a 300-line PyTorch script."
+description: "An interactive simulation of one complete training run of a GPT, end to end, with every number computed by a 300-line PyTorch script."
 image: https://alirezabayatmk.github.io/language-modeling/training-a-transformer/preview.png
 ---
 
 [Training a Transformer](https://alirezabayatmk.github.io/language-modeling/training-a-transformer/)
-is a step-by-step simulation of one complete training run of a GPT, end to end:
+is an interactive simulation of one complete training run of a GPT, end to end:
 from raw text, through the forward pass, backpropagation and the optimizer
 update, to the trained model generating text. Every number at every step is on
 screen, and every number is computed by real code.

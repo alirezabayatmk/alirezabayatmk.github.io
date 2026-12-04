@@ -1,13 +1,13 @@
 ---
-title: "Understanding BERT, one number at a time"
+title: "Understanding BERT, step by step"
 date: 2026-11-29 12:00:00
 tags: [transformers, interactive]
-description: "A step-by-step simulation of a tiny BERT, from raw text through pretraining to a fine-tuned classifier and sentence vectors, with every number computed by a PyTorch script."
+description: "An interactive simulation of a tiny BERT, from raw text through pretraining to a fine-tuned classifier and sentence vectors, with every number computed by a PyTorch script."
 image: https://alirezabayatmk.github.io/language-modeling/understanding-bert/preview.png
 ---
 
 [Understanding BERT](https://alirezabayatmk.github.io/language-modeling/understanding-bert/)
-is a step-by-step simulation of a tiny BERT, built like the real one: from raw
+is an interactive simulation of a tiny BERT, built like the real one: from raw
 text, through pretraining on both of BERT's tasks, to a fine-tuned classifier
 and trained sentence vectors. Every number at every step is on screen, and
 every number is computed by real code.
