@@ -1,6 +1,6 @@
 ---
 title: "Understanding T5, step by step"
-date: 2026-12-05 00:05:00
+date: 2026-12-05 00:05:00 +01:00
 tags: [transformers, interactive]
 description: "An interactive simulation of a tiny T5 encoder-decoder, from span corruption to answering questions it never saw in fine-tuning, with every number computed by a PyTorch script."
 image: https://alirezabayatmk.github.io/language-modeling/understanding-t5/preview.png

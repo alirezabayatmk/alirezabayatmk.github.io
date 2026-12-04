@@ -11,6 +11,7 @@ email: a.bayatmakou@gmail.com
 # For project sites (e.g. github.com/user/blog), set baseurl: "/blog".
 url: "https://alirezabayatmk.github.io"
 baseurl: ""
+timezone: Europe/Berlin   # post dates and their URLs in local time (GitHub builds in UTC)
 
 # Social / external links — used in the sidebar and footer.
 github_username: alirezabayatmk
