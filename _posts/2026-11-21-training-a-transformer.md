@@ -12,7 +12,7 @@ from raw text, through the forward pass, backpropagation and the optimizer
 update, to the trained model generating text. Every number at every step is on
 screen, and every number is computed by real code.
 
-[![A slide from the simulation: attention scores computed from the query and key matrices, with the code that produces them on the right](https://alirezabayatmk.github.io/language-modeling/training-a-transformer/preview.png)](https://alirezabayatmk.github.io/language-modeling/training-a-transformer/)
+[![A slide from the simulation: the network view of a tiny GPT, with nine tokens flowing through two transformer blocks to the next-token probabilities](https://alirezabayatmk.github.io/language-modeling/training-a-transformer/preview.png)](https://alirezabayatmk.github.io/language-modeling/training-a-transformer/)
 
 Explanations of transformers usually cover one part of this, most often
 attention or the forward pass, and show the shapes of the matrices rather than
