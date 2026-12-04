@@ -1,6 +1,6 @@
 ---
 title: "Mixture of experts, step by step"
-date: 2026-12-05 11:00:00
+date: 2026-12-05 00:06:00
 tags: [transformers, interactive]
 description: "An interactive simulation of a tiny mixture-of-experts language model built like OLMoE: the router, load balancing, training, what the experts learn, and what it costs, with every number computed by a PyTorch script."
 image: https://alirezabayatmk.github.io/language-modeling/mixture-of-experts/preview.png

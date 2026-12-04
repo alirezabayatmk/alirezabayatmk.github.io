@@ -1,6 +1,6 @@
 ---
 title: "100 GPUs for 30 days: what should you train?"
-date: 2026-12-05 12:00:00
+date: 2026-12-05 00:07:00
 tags: [transformers, interactive]
 description: "A step-by-step simulation of planning a training run with scaling laws: parameters, FLOPs and memory, then 61 real training runs, IsoFLOP curves and the Chinchilla rule, with every number from our runs or a cited published source."
 image: https://alirezabayatmk.github.io/language-modeling/scaling-a-transformer/preview.png
