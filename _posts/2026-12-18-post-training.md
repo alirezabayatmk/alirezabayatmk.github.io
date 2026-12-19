@@ -13,7 +13,7 @@ fine-tuning, LoRA, DPO and reinforcement learning with GRPO. Each method gets
 its formula, one training step on the example with every number on screen, and
 a real training run.
 
-[![A slide from the simulation: right answers in 32 samples on the pizza problem for all nine checkpoints of OLMo 2 1B, ours and Ai2's, each with a rough 95% range](https://alirezabayatmk.github.io/language-modeling/post-training/preview.png)](https://alirezabayatmk.github.io/language-modeling/post-training/)
+[![A slide from the simulation: the nine checkpoints of OLMo 2 1B compared in the evaluation, as a tree from the base model through supervised fine-tuning, LoRA, DPO and GRPO to Ai2's published SFT, DPO, RLVR and Instruct checkpoints](https://alirezabayatmk.github.io/language-modeling/post-training/preview.png)](https://alirezabayatmk.github.io/language-modeling/post-training/)
 
 Post-training is usually explained as a pipeline diagram: SFT, then preference
 tuning, then RL, with a loss formula under each box. What happens inside the

@@ -13,7 +13,7 @@ Markov model, a token classifier and a conditional random field. Each one is
 built on the CoNLL-2003 training set and scored on its test set, and every
 number for the five methods is computed by real code.
 
-[![A slide from the simulation: the Viterbi trellis of a hidden Markov model tagging a sentence with person, organization and location names](https://alirezabayatmk.github.io/language-modeling/named-entity-recognition/preview.png)](https://alirezabayatmk.github.io/language-modeling/named-entity-recognition/)
+[![A slide from the simulation: a conditional random field on the example sentence, a chain of tags where every word gets a score for each tag and every pair of neighboring tags gets a transition score](https://alirezabayatmk.github.io/language-modeling/named-entity-recognition/preview.png)](https://alirezabayatmk.github.io/language-modeling/named-entity-recognition/)
 
 These methods are usually summarized as history before the neural part begins.
 But their ideas are still inside today's taggers: BIO tags, entity-level
